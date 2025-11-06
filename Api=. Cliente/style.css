@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 30px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.relogio {
+    font-size: 1.5em;
+    margin: 15px 0;
+}
+
+.botoes button {
+    background: #0096c7;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botoes button:hover {
+    background: #48cae4;
+}
+
+ul {
+    list-style: none;
+    margin-top: 10px;
+    text-align: left;
+}
+
+ul li {
+    background: rgba(0,0,0,0.2);
+    margin: 3px 0;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+input {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 10px;
+    width: 80%;
+}
+
+button#btnVirtual {
+    margin-top: 10px;
+    background: #90e0ef;
+    color: #000;
+}

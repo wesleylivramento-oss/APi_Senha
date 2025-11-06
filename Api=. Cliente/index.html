@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atendimento Clínica Médica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1> Clínica Vida & Saúde</h1>
+    <h2>Gerador de Senhas</h2>
+
+    <div class="relogio" id="relogio"></div>
+
+    <div class="botoes">
+        <button id="btnNormal">Senha Normal</button>
+        <button id="btnPreferencial">Senha Preferencial</button>
+    </div>
+
+    <div class="fila">
+        <h3>Fila de Atendimentos</h3>
+        <ul id="listaFila"></ul>
+    </div>
+
+    <div class="painel">
+        <h3>Última Senha Atendida:</h3>
+        <p id="ultimaSenha">Nenhuma ainda</p>
+    </div>
+
+    <div class="tma">
+        <h3>TMA (Tempo Médio de Atendimento)</h3>
+        <p id="tma">--:--</p>
+    </div>
+
+    <div class="virtual">
+        <h3>Agendamento Virtual</h3>
+        <input type="text" id="nomeVirtual" placeholder="Nome do Paciente">
+        <button id="btnVirtual">Agendar Atendimento Virtual</button>
+        <ul id="listaVirtual"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
